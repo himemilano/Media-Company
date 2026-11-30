@@ -1,0 +1,30 @@
+=== THEME ===
+JKC_007_sports_day
+
+=== TITLE ===
+Why Japanese Students Clean Their Own Schools
+
+=== DESCRIPTION ===
+Discover how daily school cleaning routines in Japan help children build responsibility, teamwork, and strong community bonds.
+
+=== SUBTITLES & NARRATION SCRIPTS ===
+[Slide 1]
+  Subtitle (Screen Text): Why do Japanese students clean schools?
+  Narration (Voice): Why do students in Japan spend time cleaning their schools?
+
+[Slide 2]
+  Subtitle (Screen Text): Daily cleaning is part of school.
+  Narration (Voice): Every day, children gather to scrub classrooms and shared hallways.
+
+[Slide 3]
+  Subtitle (Screen Text): Shared work teaches social responsibility.
+  Narration (Voice): Cleaning together teaches children to take pride in common spaces.
+
+[Slide 4]
+  Subtitle (Screen Text): Early cooperation creates stronger communities.
+  Narration (Voice): When kids contribute early, entire communities learn to trust more.
+
+[Slide 5]
+  Subtitle (Screen Text): Shared chores strengthen family bonds.
+  Narration (Voice): Shared household chores can build stronger bonds in your family.
+
