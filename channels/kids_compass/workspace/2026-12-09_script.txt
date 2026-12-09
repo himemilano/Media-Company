@@ -1,0 +1,30 @@
+=== THEME ===
+JKC_010_safe_neighborhood
+
+=== TITLE ===
+Can Trust Make a Community Safer?
+
+=== DESCRIPTION ===
+Discover how everyday interactions and volunteer presence in Japanese neighborhoods help teach children citizenship and civic responsibility. Learn how shared effort builds stronger communities.
+
+=== SUBTITLES & NARRATION SCRIPTS ===
+[Slide 1]
+  Subtitle (Screen Text): Can trust make communities safer?
+  Narration (Voice): Can everyday trust actually make a local neighborhood much safer?
+
+[Slide 2]
+  Subtitle (Screen Text): Local volunteers watch over children.
+  Narration (Voice): In many Japanese neighborhoods, local volunteers watch over walking students.
+
+[Slide 3]
+  Subtitle (Screen Text): Daily greetings build real connection.
+  Narration (Voice): Daily greetings build real connections that encourage residents to help.
+
+[Slide 4]
+  Subtitle (Screen Text): Citizenship means helping each other.
+  Narration (Voice): Children learn early that active civic care protects the community.
+
+[Slide 5]
+  Subtitle (Screen Text): Shared responsibility builds stronger neighborhoods.
+  Narration (Voice): Shared everyday responsibility creates stronger bonds for every child.
+
