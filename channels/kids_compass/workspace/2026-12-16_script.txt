@@ -1,30 +1,30 @@
 === THEME ===
-JKC_003_lunch
+JKC_009_disaster_preparedness
 
 === TITLE ===
-Why Japanese Students Serve School Lunch
+Why Japanese Kids Greet Neighbors Every Day
 
 === DESCRIPTION ===
-Discover how serving school lunch in Japan teaches children shared responsibility, gratitude, and community connection beyond simple nutrition.
+Discover how daily greetings and simple interactions help build community trust and safety in Japanese neighborhoods.
 
 === SUBTITLES & NARRATION SCRIPTS ===
 [Slide 1]
-  Subtitle (Screen Text): Serving Lunch Together
-  Narration (Voice): Why do Japanese elementary students serve lunch to each other?
+  Subtitle (Screen Text): Why greet neighbors every day?
+  Narration (Voice): Why are young children actively encouraged to greet their neighbors?
 
 [Slide 2]
-  Subtitle (Screen Text): A Daily Classroom Routine
-  Narration (Voice): Every day, children prepare and serve meals to their classmates.
+  Subtitle (Screen Text): Daily greetings build local familiarity.
+  Narration (Voice): Japanese students routinely share polite greetings with local residents daily.
 
 [Slide 3]
-  Subtitle (Screen Text): Learning Shared Responsibility
-  Narration (Voice): Serving others teaches shared responsibility and daily gratitude for food.
+  Subtitle (Screen Text): Repeated interactions foster genuine trust.
+  Narration (Voice): Repeated simple interactions slowly build meaningful trust across the community.
 
 [Slide 4]
-  Subtitle (Screen Text): Building Caring Communities
-  Narration (Voice): These small contributions build accountability and stronger, more caring communities.
+  Subtitle (Screen Text): Connected neighbors help each other.
+  Narration (Voice): Familiar residents naturally watch over children and offer mutual support.
 
 [Slide 5]
-  Subtitle (Screen Text): Routines Shape Good Citizens
-  Narration (Voice): Simple daily routines help children grow into thoughtful, responsible citizens.
+  Subtitle (Screen Text): Trust grows through small connections.
+  Narration (Voice): Safety strengthens whenever we connect regularly with people nearby.
 
