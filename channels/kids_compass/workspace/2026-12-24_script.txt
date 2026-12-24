@@ -1,0 +1,30 @@
+=== THEME ===
+JKC_001_commute
+
+=== TITLE ===
+How Japanese Communities Build Independent Kids #shorts
+
+=== DESCRIPTION ===
+Discover how daily school walking routes help children build confidence, situational awareness, and trust within their local communities.
+
+=== SUBTITLES & NARRATION SCRIPTS ===
+[Slide 1]
+  Subtitle (Screen Text): What if independence started earlier?
+  Narration (Voice): What if childhood independence actually started much earlier than expected?
+
+[Slide 2]
+  Subtitle (Screen Text): Parents rarely drive children daily.
+  Narration (Voice): In Japan, most parents do not drive kids to school.
+
+[Slide 3]
+  Subtitle (Screen Text): Kids navigate their own routes.
+  Narration (Voice): Instead, children practice navigating their local streets together every morning.
+
+[Slide 4]
+  Subtitle (Screen Text): Shared vigilance creates safer communities.
+  Narration (Voice): Neighbors watch the routes, building shared awareness and practical safety.
+
+[Slide 5]
+  Subtitle (Screen Text): Trusted children grow capable.
+  Narration (Voice): When communities offer trust, young children often become remarkably capable.
+
