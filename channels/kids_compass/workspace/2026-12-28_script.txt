@@ -1,0 +1,30 @@
+=== THEME ===
+JKC_003_lunch
+
+=== TITLE ===
+Why Japanese Students Serve Their Own Lunch
+
+=== DESCRIPTION ===
+Discover how the daily tradition of serving school lunch in Japan teaches respect, community connection, and healthy habits.
+
+=== SUBTITLES & NARRATION SCRIPTS ===
+[Slide 1]
+  Subtitle (Screen Text): Serving lunch to classmates
+  Narration (Voice): Why do Japanese elementary students serve lunch to each other?
+
+[Slide 2]
+  Subtitle (Screen Text): A shared daily routine
+  Narration (Voice): In many schools, children prepare and serve balanced meals daily.
+
+[Slide 3]
+  Subtitle (Screen Text): Building respect through meals
+  Narration (Voice): Eating together builds mutual respect and strengthens classroom community bonds.
+
+[Slide 4]
+  Subtitle (Screen Text): Connecting food to society
+  Narration (Voice): These food habits connect personal wellness directly to broader society.
+
+[Slide 5]
+  Subtitle (Screen Text): Respect reduces food waste
+  Narration (Voice): Teaching respect for meals can help children reduce food waste.
+
